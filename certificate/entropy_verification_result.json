@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "rectangles": 176,
+  "checked_corners": 704,
+  "covered_cells": 568,
+  "maximum_upper_endpoint": "[-0.0000009083685216098914210031284871325457628036692651441292888350476825764116, -0.0000009083685216098914210031284871325457628036692651441292888350476825764116]",
+  "precision_decimal_digits": 65,
+  "python": "3.12.14",
+  "mpmath": "1.3.0",
+  "stored_rectangles_sha256": "a74389280ce8dbf380a0dd4c626f334f6136d1fa885e23a845edb6b7f10e623b"
+}

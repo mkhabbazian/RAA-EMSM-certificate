@@ -1,0 +1,21 @@
+{
+  "RAA_EMSM_simplified.pdf": "5b362dd45250fec6019e4ff4f9e6e4aecfde6f58bca9b90d24d50824b0d07bc0",
+  "RAA_EMSM_simplified.tex": "0d9544f54f693ce92b8410611a30abf2da7a3d7cd6ba2855c254c20ed9e66d7d",
+  "README.txt": "e1af7623d348ecde55211c46b1057eef996786073e1ae26a115d29022e906ce5",
+  "REVISION_NOTES.txt": "91b468671ed16b3da5cbc64a03d7358e71aca82bf3d1e43e9be84bf8d1312cd9",
+  "certificate/README.txt": "51156de2a527ad9a6388fe8febfcd1a286110936746d3ed7110a332d684f29ae",
+  "certificate/VERIFICATION_ENVIRONMENT.json": "bf5a687caf314ac3f397ccec45ac6c6ea39f0caaab0af83da18aef062dfef26d",
+  "certificate/entropy_leaves.json": "a74389280ce8dbf380a0dd4c626f334f6136d1fa885e23a845edb6b7f10e623b",
+  "certificate/entropy_verification_result.json": "53247b43a0239becae72a0934f0a4e8f5afe2c47dd984860ed78e1526d509b9d",
+  "certificate/finite_bounds.py": "9a7f7ceaa6c6a310c9700df34410f0a3bbdfff808d00b817bc1cd8e6deda7120",
+  "certificate/r2_noise_results.json": "5805b66da833e07a2e98dbd6ddd7960e4e8747abe04fc1af195a488238217b0d",
+  "certificate/reproduce.py": "4e3fb5ed3da26d63b84666ed48f9d453cdc0e601ce385c9d00d80ab50913592e",
+  "certificate/reproduction.log": "0b462ca3badfeccb7ead44b5874a4b0dd9cb93306c06e62a8cc49c4471fc2232",
+  "certificate/requirements.txt": "a699f46ed76bd216f1081b6b2330e4fb45d7c8c5a5354b208694d6590a5a8645",
+  "certificate/results.json": "89b2b39f622be022123b952bd64fc3821fe1f217ff1556f4eeb2e88cfc5e3daf",
+  "certificate/verification_summary.json": "e63ca73054de7b0e7d120ce822c4f878b5540c246a18b8d130e14976f6c6587a",
+  "certificate/verify_closed_return.py": "914f31e4cf188c319984e2980c64afa35bf97fb8f3c7ae2f74fd89035b5ddb6b",
+  "certificate/verify_entropy.py": "4c7796d47692f175fbd8549b869583e97cf5e6824e08a7f88f22f00d8593e3ef",
+  "certificate/verify_medium_weights.py": "a58050bd5f58cf44be01b9c874fc0cd6d8cbd6764df0f635927a7166cec0b1cb",
+  "certificate/verify_r2_noise.py": "5230ab1ae6ae49a35c11eba806b0ac0f17d6dc3637bdeaa216f99eb725ca6323"
+}
